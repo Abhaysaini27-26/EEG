@@ -1,1 +1,1 @@
-# EEG
+# EEG SMART HOME BCI
